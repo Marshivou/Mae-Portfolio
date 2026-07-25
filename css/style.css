@@ -1,0 +1,132 @@
+:root {
+  --bg: #ffffff;
+  --bg-soft: #fbf1f1;
+  --burgundy: #6d1b2b;
+  --burgundy-deep: #4e1220;
+  --burgundy-light: #a24357;
+  --text: #2b1a1e;
+  --text-dim: #8a6970;
+  --line: #ecd9dc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---- design tokens as plain classes (Tailwind CDN doesn't know these
+   custom colors, so these rules do the real work) ---- */
+.font-display {
+  font-family: "Playfair Display", serif;
+}
+.bg-soft {
+  background-color: var(--bg-soft);
+}
+.bg-burgundy {
+  background-color: var(--burgundy);
+}
+.text-burgundy {
+  color: var(--burgundy);
+}
+.text-burgundy-deep {
+  color: var(--burgundy-deep);
+}
+.text-dim {
+  color: var(--text-dim);
+}
+.border-line {
+  border-color: var(--line);
+}
+.border-burgundy {
+  border-color: var(--burgundy);
+}
+
+/* hover variants (hand-written since these aren't real Tailwind colors) */
+.hover\:text-burgundy:hover {
+  color: var(--burgundy);
+}
+.hover\:border-burgundy:hover {
+  border-color: var(--burgundy);
+}
+.hover\:bg-burgundy-deep:hover {
+  background-color: var(--burgundy-deep);
+}
+
+::selection {
+  background-color: var(--burgundy);
+  color: #fff;
+}
+*:focus-visible {
+  outline: 2px solid var(--burgundy);
+  outline-offset: 3px;
+}
+
+/* ---- hero glow ---- */
+.glow {
+  background: radial-gradient(
+    circle,
+    rgba(109, 27, 43, 0.1) 0%,
+    rgba(109, 27, 43, 0) 70%
+  );
+}
+
+/* ---- lanyard + badge ---- */
+.lanyard-strap {
+  background: repeating-linear-gradient(
+    135deg,
+    var(--burgundy),
+    var(--burgundy) 8px,
+    var(--burgundy-light) 8px,
+    var(--burgundy-light) 16px
+  );
+}
+.badge-swing {
+  transform-origin: top center;
+  animation: badge-swing 6.5s ease-in-out infinite;
+}
+@keyframes badge-swing {
+  0%,
+  100% {
+    transform: rotate(-3deg) translateX(-2px);
+  }
+  50% {
+    transform: rotate(3deg) translateX(2px);
+  }
+}
+
+/* ---- scroll reveal ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(2rem);
+  transition:
+    opacity 0.7s ease-out,
+    transform 0.7s ease-out;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ---- scrollbar ---- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-soft);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--burgundy-light);
+}

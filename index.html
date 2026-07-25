@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruffa Mae Sequito, LPT — Online ESL Teacher</title>
+    <meta
+      name="description"
+      content="Ruffa Mae Sequito, LPT — Licensed Professional Teacher and aspiring Online ESL Teacher."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN handles layout/spacing utilities; css/style.css handles the burgundy design tokens and animation -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="min-h-screen w-full relative">
+    <!-- ---------- NAV ---------- -->
+    <header
+      class="fixed top-0 left-0 right-0 z-40 bg-white/90 backdrop-blur border-b border-line"
+    >
+      <div
+        class="max-w-5xl mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <button
+          data-scroll-to="hero"
+          class="font-display italic text-lg text-burgundy-deep"
+        >
+          Ruffa Mae
+        </button>
+        <nav class="hidden md:flex items-center gap-8">
+          <button
+            data-scroll-to="about"
+            class="text-sm text-dim hover:text-burgundy transition-colors"
+          >
+            About
+          </button>
+          <button
+            data-scroll-to="education"
+            class="text-sm text-dim hover:text-burgundy transition-colors"
+          >
+            Education
+          </button>
+          <button
+            data-scroll-to="experience"
+            class="text-sm text-dim hover:text-burgundy transition-colors"
+          >
+            Experience
+          </button>
+          <button
+            data-scroll-to="skills"
+            class="text-sm text-dim hover:text-burgundy transition-colors"
+          >
+            Skills
+          </button>
+          <button
+            data-scroll-to="contact"
+            class="text-sm text-dim hover:text-burgundy transition-colors"
+          >
+            Contact
+          </button>
+        </nav>
+        <button
+          id="mobile-menu-toggle"
+          aria-label="Toggle menu"
+          class="md:hidden text-burgundy-deep"
+        >
+          <i data-lucide="menu" id="menu-icon"></i>
+          <i data-lucide="x" id="close-icon" class="hidden"></i>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden flex-col gap-1 px-6 pb-4">
+        <button
+          data-scroll-to="about"
+          class="text-left py-2 text-sm text-dim hover:text-burgundy transition-colors"
+        >
+          About
+        </button>
+        <button
+          data-scroll-to="education"
+          class="text-left py-2 text-sm text-dim hover:text-burgundy transition-colors"
+        >
+          Education
+        </button>
+        <button
+          data-scroll-to="experience"
+          class="text-left py-2 text-sm text-dim hover:text-burgundy transition-colors"
+        >
+          Experience
+        </button>
+        <button
+          data-scroll-to="skills"
+          class="text-left py-2 text-sm text-dim hover:text-burgundy transition-colors"
+        >
+          Skills
+        </button>
+        <button
+          data-scroll-to="contact"
+          class="text-left py-2 text-sm text-dim hover:text-burgundy transition-colors"
+        >
+          Contact
+        </button>
+      </div>
+    </header>
+
+    <!-- ---------- HERO ---------- -->
+    <section
+      id="hero"
+      class="relative min-h-screen flex flex-col justify-center px-6 md:px-12 lg:px-16 pt-24 overflow-hidden"
+    >
+      <div class="absolute inset-0 glow pointer-events-none"></div>
+
+      <div
+        class="relative z-10 max-w-5xl mx-auto w-full flex flex-col md:flex-row items-center md:items-start justify-between gap-12 md:gap-8"
+      >
+        <!-- intro text — anchored left on desktop -->
+        <div class="text-center md:text-left max-w-xl">
+          <p class="text-sm text-burgundy tracking-widest uppercase mb-4">
+            Hi, I'm Ruffa
+          </p>
+          <h1
+            class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-burgundy-deep leading-tight"
+          >
+            Ruffa Mae Sequito
+          </h1>
+          <p class="font-display italic text-lg md:text-2xl text-burgundy mt-4">
+            Licensed Professional Teacher
+          </p>
+          <p
+            class="text-dim max-w-md mt-5 text-sm md:text-base leading-relaxed mx-auto md:mx-0"
+          >
+            Aspiring Online ESL Teacher who helps students build confidence and
+            fluency in English — patient, prepared, and passionate about every
+            lesson.
+          </p>
+          <button
+            data-scroll-to="about"
+            class="mt-10 bg-burgundy text-white text-sm px-7 py-3 rounded-full hover:bg-burgundy-deep transition-colors"
+          >
+            Learn more about me
+          </button>
+        </div>
+
+        <!-- hanging photo badge on a long lanyard — anchored right -->
+        <div class="shrink-0 flex flex-col items-center pt-2 md:pt-6">
+          <div class="badge-swing flex flex-col items-center">
+            <div
+              class="w-3 h-3 rounded-full border-2 border-burgundy bg-white z-10 -mb-1"
+            ></div>
+            <div
+              class="lanyard-strap w-2.5 h-24 sm:h-28 md:h-36 lg:h-48 rounded-b-sm"
+            ></div>
+            <div
+              class="w-32 sm:w-36 md:w-40 bg-white border border-line rounded-2xl p-3 shadow-xl -mt-1"
+            >
+              <div class="rounded-xl overflow-hidden border border-line">
+                <img
+                  src="images/ruffa-photo.jpg"
+                  alt="Ruffa Mae Sequito"
+                  class="w-full h-auto block"
+                />
+              </div>
+              <p
+                class="font-display text-xs md:text-sm text-burgundy-deep font-semibold text-center mt-2 leading-tight"
+              >
+                Ruffa Mae Sequito
+              </p>
+              <p
+                class="text-[9px] md:text-[10px] text-dim uppercase tracking-widest text-center mt-1"
+              >
+                LPT · ESL Teacher
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto">
+      <!-- ---------- ABOUT ---------- -->
+      <section id="about" data-reveal class="reveal px-6 py-24">
+        <p
+          class="text-sm text-burgundy tracking-widest uppercase mb-3 text-center"
+        >
+          About
+        </p>
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold text-burgundy-deep text-center mb-10"
+        >
+          A little about me
+        </h2>
+
+        <div
+          class="bg-soft border border-line rounded-3xl p-8 md:p-10 max-w-2xl mx-auto relative"
+        >
+          <i
+            data-lucide="quote"
+            class="text-burgundy-light opacity-40 mb-3"
+            style="width: 28px; height: 28px"
+          ></i>
+          <p
+            class="text-sm md:text-base leading-relaxed"
+            style="color: var(--text)"
+          >
+            I'm a Licensed Professional Teacher with a background in Secondary
+            Education, and I love helping students grow their English
+            communication skills. During my practice teaching, I built hands-on
+            experience in lesson planning, classroom management, and keeping
+            students engaged. I'm patient, hardworking, and adaptable — and I'm
+            excited to bring that same energy to online ESL teaching, with fun,
+            effective lessons tailored to each learner.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-4 mt-8">
+          <span
+            class="text-xs md:text-sm border border-burgundy text-burgundy rounded-full px-4 py-2"
+            >BSEd Filipino, 2025</span
+          >
+          <span
+            class="text-xs md:text-sm border border-burgundy text-burgundy rounded-full px-4 py-2"
+            >PRC-Licensed Teacher</span
+          >
+          <span
+            class="text-xs md:text-sm border border-burgundy text-burgundy rounded-full px-4 py-2"
+            >Practice Teaching Oct '24–Feb '25</span
+          >
+        </div>
+      </section>
+
+      <!-- ---------- EDUCATION + LICENSE ---------- -->
+      <section
+        id="education"
+        data-reveal
+        class="reveal px-6 py-24 bg-soft rounded-[2rem]"
+      >
+        <p
+          class="text-sm text-burgundy tracking-widest uppercase mb-3 text-center"
+        >
+          Credentials
+        </p>
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold text-burgundy-deep text-center mb-10"
+        >
+          Education &amp; License
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+          <div class="bg-white border border-line rounded-2xl p-6">
+            <i
+              data-lucide="graduation-cap"
+              class="text-burgundy mb-3"
+              style="width: 28px; height: 28px"
+            ></i>
+            <h3
+              class="font-display text-lg font-semibold text-burgundy-deep mb-1"
+            >
+              Bachelor of Secondary Education
+            </h3>
+            <p class="text-sm text-dim mb-1">major in Filipino</p>
+            <p class="text-sm" style="color: var(--text)">
+              Northern Iloilo State University
+            </p>
+            <p class="text-xs text-dim mt-2">2021 — June 2025</p>
+          </div>
+
+          <div class="bg-white border border-line rounded-2xl p-6">
+            <i
+              data-lucide="award"
+              class="text-burgundy mb-3"
+              style="width: 28px; height: 28px"
+            ></i>
+            <h3
+              class="font-display text-lg font-semibold text-burgundy-deep mb-1"
+            >
+              Licensed Professional Teacher
+            </h3>
+            <p class="text-sm text-dim mb-1">(LPT)</p>
+            <p class="text-sm" style="color: var(--text)">
+              Professional Regulation Commission
+            </p>
+            <p class="text-xs text-dim mt-2">
+              License No. — add once available
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- EXPERIENCE ---------- -->
+      <section id="experience" data-reveal class="reveal px-6 py-24">
+        <p
+          class="text-sm text-burgundy tracking-widest uppercase mb-3 text-center"
+        >
+          Experience
+        </p>
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold text-burgundy-deep text-center mb-10"
+        >
+          Teaching Experience
+        </h2>
+
+        <div
+          class="max-w-2xl mx-auto border border-line rounded-3xl p-8 bg-soft"
+        >
+          <div class="flex items-start justify-between flex-wrap gap-2 mb-4">
+            <div>
+              <h3 class="font-display text-xl font-semibold text-burgundy-deep">
+                Practice Teacher
+              </h3>
+              <p class="text-sm text-burgundy">Balasan National Highschool</p>
+            </div>
+            <span
+              class="text-xs text-dim border border-line rounded-full px-3 py-1 bg-white"
+            >
+              Oct 2024 — Feb 2025
+            </span>
+          </div>
+          <ul class="space-y-2">
+            <li
+              class="flex items-start gap-2 text-sm"
+              style="color: var(--text)"
+            >
+              <i
+                data-lucide="check-circle-2"
+                class="text-burgundy mt-0.5 shrink-0"
+                style="width: 16px; height: 16px"
+              ></i>
+              <span>Prepared and delivered classroom lessons</span>
+            </li>
+            <li
+              class="flex items-start gap-2 text-sm"
+              style="color: var(--text)"
+            >
+              <i
+                data-lucide="check-circle-2"
+                class="text-burgundy mt-0.5 shrink-0"
+                style="width: 16px; height: 16px"
+              ></i>
+              <span>Created lesson plans and instructional materials</span>
+            </li>
+            <li
+              class="flex items-start gap-2 text-sm"
+              style="color: var(--text)"
+            >
+              <i
+                data-lucide="check-circle-2"
+                class="text-burgundy mt-0.5 shrink-0"
+                style="width: 16px; height: 16px"
+              ></i>
+              <span>Managed classroom activities and student behavior</span>
+            </li>
+            <li
+              class="flex items-start gap-2 text-sm"
+              style="color: var(--text)"
+            >
+              <i
+                data-lucide="check-circle-2"
+                class="text-burgundy mt-0.5 shrink-0"
+                style="width: 16px; height: 16px"
+              ></i>
+              <span>Assessed students' learning progress</span>
+            </li>
+            <li
+              class="flex items-start gap-2 text-sm"
+              style="color: var(--text)"
+            >
+              <i
+                data-lucide="check-circle-2"
+                class="text-burgundy mt-0.5 shrink-0"
+                style="width: 16px; height: 16px"
+              ></i>
+              <span>Encouraged student participation and communication</span>
+            </li>
+            <li
+              class="flex items-start gap-2 text-sm"
+              style="color: var(--text)"
+            >
+              <i
+                data-lucide="check-circle-2"
+                class="text-burgundy mt-0.5 shrink-0"
+                style="width: 16px; height: 16px"
+              ></i>
+              <span
+                >Maintained a positive and engaging learning environment</span
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ---------- SKILLS ---------- -->
+      <section
+        id="skills"
+        data-reveal
+        class="reveal px-6 py-24 bg-soft rounded-[2rem]"
+      >
+        <p
+          class="text-sm text-burgundy tracking-widest uppercase mb-3 text-center"
+        >
+          Skills
+        </p>
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold text-burgundy-deep text-center mb-10"
+        >
+          What I bring to the classroom
+        </h2>
+
+        <div
+          class="flex flex-wrap justify-center gap-3 max-w-2xl mx-auto mb-16"
+        >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Communication Skills</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Classroom Management</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Lesson Planning</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Student Engagement</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Time Management</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Microsoft Word</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Microsoft PowerPoint</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Adaptability &amp; Flexibility</span
+          >
+          <span
+            class="text-xs md:text-sm bg-white border border-line px-4 py-2 rounded-full hover:border-burgundy hover:text-burgundy transition-colors"
+            >Teamwork</span
+          >
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6 max-w-2xl mx-auto mb-16">
+          <div
+            class="flex items-center gap-3 bg-white border border-line rounded-2xl px-5 py-4"
+          >
+            <i
+              data-lucide="heart"
+              class="text-burgundy shrink-0"
+              style="width: 20px; height: 20px"
+            ></i>
+            <span class="text-sm" style="color: var(--text)"
+              >Patient &amp; Friendly</span
+            >
+          </div>
+          <div
+            class="flex items-center gap-3 bg-white border border-line rounded-2xl px-5 py-4"
+          >
+            <i
+              data-lucide="check-circle-2"
+              class="text-burgundy shrink-0"
+              style="width: 20px; height: 20px"
+            ></i>
+            <span class="text-sm" style="color: var(--text)"
+              >Responsible &amp; Organized</span
+            >
+          </div>
+          <div
+            class="flex items-center gap-3 bg-white border border-line rounded-2xl px-5 py-4"
+          >
+            <i
+              data-lucide="book-open"
+              class="text-burgundy shrink-0"
+              style="width: 20px; height: 20px"
+            ></i>
+            <span class="text-sm" style="color: var(--text)"
+              >Passionate About Teaching</span
+            >
+          </div>
+          <div
+            class="flex items-center gap-3 bg-white border border-line rounded-2xl px-5 py-4"
+          >
+            <i
+              data-lucide="sprout"
+              class="text-burgundy shrink-0"
+              style="width: 20px; height: 20px"
+            ></i>
+            <span class="text-sm" style="color: var(--text)"
+              >Willing to Learn &amp; Grow</span
+            >
+          </div>
+        </div>
+
+        <div class="max-w-2xl mx-auto">
+          <p
+            class="text-center text-xs text-dim uppercase tracking-widest mb-4"
+          >
+            Languages
+          </p>
+          <div class="flex justify-center gap-4">
+            <span
+              class="text-sm bg-white border border-burgundy text-burgundy rounded-full px-5 py-2"
+              >English</span
+            >
+            <span
+              class="text-sm bg-white border border-burgundy text-burgundy rounded-full px-5 py-2"
+              >Filipino</span
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- TECHNICAL SETUP ---------- -->
+      <section data-reveal class="reveal px-6 py-24">
+        <p
+          class="text-sm text-burgundy tracking-widest uppercase mb-3 text-center"
+        >
+          Ready to teach
+        </p>
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold text-burgundy-deep text-center mb-10"
+        >
+          My Teaching Setup
+        </h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto">
+          <div
+            class="flex flex-col items-center text-center gap-2 border border-line rounded-2xl px-4 py-6"
+          >
+            <i
+              data-lucide="laptop"
+              class="text-burgundy"
+              style="width: 22px; height: 22px"
+            ></i>
+            <span class="text-xs text-dim">Laptop / Desktop</span>
+          </div>
+          <div
+            class="flex flex-col items-center text-center gap-2 border border-line rounded-2xl px-4 py-6"
+          >
+            <i
+              data-lucide="wifi"
+              class="text-burgundy"
+              style="width: 22px; height: 22px"
+            ></i>
+            <span class="text-xs text-dim">Stable Internet Connection</span>
+          </div>
+          <div
+            class="flex flex-col items-center text-center gap-2 border border-line rounded-2xl px-4 py-6"
+          >
+            <i
+              data-lucide="headphones"
+              class="text-burgundy"
+              style="width: 22px; height: 22px"
+            ></i>
+            <span class="text-xs text-dim">Noise-Cancelling Headset</span>
+          </div>
+          <div
+            class="flex flex-col items-center text-center gap-2 border border-line rounded-2xl px-4 py-6"
+          >
+            <i
+              data-lucide="home"
+              class="text-burgundy"
+              style="width: 22px; height: 22px"
+            ></i>
+            <span class="text-xs text-dim">Quiet Teaching Environment</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- CONTACT ---------- -->
+      <section id="contact" data-reveal class="reveal px-6 py-24">
+        <p
+          class="text-sm text-burgundy tracking-widest uppercase mb-3 text-center"
+        >
+          Contact
+        </p>
+        <h2
+          class="font-display text-3xl md:text-4xl font-bold text-burgundy-deep text-center mb-4"
+        >
+          Let's work together
+        </h2>
+        <p class="text-dim text-sm text-center max-w-md mx-auto mb-10">
+          Open to Online ESL Teaching opportunities. I'd love to hear from you.
+        </p>
+
+        <div class="flex flex-col gap-4 max-w-md mx-auto">
+          <a
+            href="mailto:ruffamaesequito@gmail.com"
+            class="flex items-center gap-3 border border-line hover:border-burgundy hover:text-burgundy transition-colors px-5 py-3 rounded-full text-sm"
+          >
+            <i data-lucide="mail" style="width: 16px; height: 16px"></i>
+            ruffamaesequito@gmail.com
+          </a>
+          <a
+            href="tel:+639162164644"
+            class="flex items-center gap-3 border border-line hover:border-burgundy hover:text-burgundy transition-colors px-5 py-3 rounded-full text-sm"
+          >
+            <i data-lucide="phone" style="width: 16px; height: 16px"></i> +63
+            916 216 4644
+          </a>
+          <a
+            href="https://wa.me/639162164644"
+            target="_blank"
+            rel="noreferrer"
+            class="flex items-center gap-3 border border-line hover:border-burgundy hover:text-burgundy transition-colors px-5 py-3 rounded-full text-sm"
+          >
+            <i
+              data-lucide="message-circle"
+              style="width: 16px; height: 16px"
+            ></i>
+            WhatsApp
+          </a>
+          <div class="flex items-center gap-3 text-dim px-5 py-3 text-sm">
+            <i data-lucide="map-pin" style="width: 16px; height: 16px"></i>
+            Imus, Cavite, Philippines
+          </div>
+        </div>
+      </section>
+
+      <footer
+        class="px-6 py-10 border-t border-line text-center text-xs text-dim"
+      >
+        © 2026 Ruffa Mae Sequito, LPT
+      </footer>
+    </main>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
